@@ -1,2 +1,3 @@
 Shreyansh Chaudhary
 Bengaluru
+Skills: JavaScript, React
